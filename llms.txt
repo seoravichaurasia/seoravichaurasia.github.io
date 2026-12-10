@@ -1,6 +1,6 @@
 # Ravi Chaurasia
 
-> SEO Executive with hands-on experience in on-page, technical and e-commerce SEO. Based in Dehradun, moving to Jaipur in November 2026, open to SEO roles in Jaipur and remote.
+> SEO Executive with 1.5+ years of hands-on experience in on-page, technical and e-commerce SEO. Based in Dehradun, Uttarakhand, open to SEO roles in Dehradun and remote, and available for freelance SEO work.
 
 This is the portfolio of Ravi Chaurasia. It lists the client websites he has worked on, his SEO skills and tools, his experience and how to contact him.
 
@@ -12,6 +12,7 @@ Freelance blog writer for Auralis (https://auralis.buzz/), Oct 2026 to present
 - [Projects](https://seoravichaurasia.github.io/#work): Client websites I have worked on
 - [Skills](https://seoravichaurasia.github.io/#skills): SEO skills and tools
 - [Experience](https://seoravichaurasia.github.io/#experience): Work history and education
+- [Hire me](https://seoravichaurasia.github.io/#hire): Freelance SEO services (audit, on-page, technical, local, e-commerce, link building)
 - [Contact](https://seoravichaurasia.github.io/#contact): Email, phone and WhatsApp
 - [LinkedIn](https://www.linkedin.com/in/ravichaurasia9261/): Ravi Chaurasia on LinkedIn
 

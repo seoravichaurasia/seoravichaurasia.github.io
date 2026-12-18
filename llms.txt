@@ -6,6 +6,8 @@ This is the portfolio of Ravi Chaurasia. It lists the client websites he has wor
 
 Freelance blog writer for Auralis (https://auralis.buzz/), Oct 2026 to present
 
+Own SEO website: seoravi.me (https://seoravi.me/), Ravi Digital Marketing, with a free SEO audit tool (40+ checks) and SEO services to book.
+
 ## Sections
 
 - [About](https://seoravichaurasia.github.io/#top): Who I am and how I work
@@ -14,6 +16,7 @@ Freelance blog writer for Auralis (https://auralis.buzz/), Oct 2026 to present
 - [Experience](https://seoravichaurasia.github.io/#experience): Work history and education
 - [Hire me](https://seoravichaurasia.github.io/#hire): Freelance SEO services (audit, on-page, technical, local, e-commerce, link building)
 - [Contact](https://seoravichaurasia.github.io/#contact): Email, phone and WhatsApp
+- [seoravi.me](https://seoravi.me/): Ravi's SEO website with a free SEO audit tool
 - [LinkedIn](https://www.linkedin.com/in/ravichaurasia9261/): Ravi Chaurasia on LinkedIn
 
 ## Projects

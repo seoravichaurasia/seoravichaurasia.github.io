@@ -536,3 +536,22 @@ nav a.navcta::after{display:none!important}
 @keyframes sfPop{0%{transform:scale(.6);opacity:0}100%{transform:none;opacity:1}}
 @keyframes sfShake{0%,100%{transform:none}25%{transform:translate(-3px,2px)}50%{transform:translate(3px,-2px)}75%{transform:translate(-2px,1px)}}
 @media (prefers-reduced-motion:reduce){.site-feature.sf-wait{opacity:1;transform:none}.site-feature.slam,.site-feature.slam::after,.site-feature.slam .sf-cta,.hire.shake{animation:none}}
+
+/* Available badge in header (Dec 2026) */
+.brandwrap{display:flex;align-items:center;gap:10px;min-width:0}
+.hdr-avail{display:inline-flex;align-items:center;gap:7px;padding:4px 11px 4px 9px;border-radius:999px;background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.4);color:#15803d;font-size:.78rem;font-weight:700;text-decoration:none;white-space:nowrap;transition:background .2s ease}
+.hdr-avail:hover{background:rgba(34,197,94,.18)}
+.hdr-avail .adot{width:8px;height:8px;border-radius:50%;background:#22c55e;animation:nbPulse 2s infinite}
+.hdr-avail .a-short{display:none}
+[data-theme="dark"] .hdr-avail{color:#4ade80;background:rgba(34,197,94,.12);border-color:rgba(74,222,128,.4)}
+@media (max-width:420px){.hdr-avail .a-long{display:none}.hdr-avail .a-short{display:inline}.hdr-avail{font-size:.72rem;padding:3px 9px 3px 7px}}
+@media (prefers-reduced-motion:reduce){.hdr-avail .adot{animation:none}}
+/* Hero stats strip */
+.stats{list-style:none;padding:0;margin:34px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:760px}
+.stats li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 14px;text-align:center;box-shadow:0 6px 18px -14px rgba(0,0,0,.35);transition:transform .25s ease,border-color .25s ease}
+.stats li:hover{transform:translateY(-3px);border-color:var(--accent)}
+.stats .num{display:block;font-size:2rem;font-weight:800;line-height:1.1;color:var(--brand);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.stats .num.done{animation:sPop .35s cubic-bezier(.3,1.6,.5,1)}
+.stats .lbl{display:block;margin-top:4px;font-size:.82rem;color:var(--muted);font-weight:600}
+@keyframes sPop{50%{transform:scale(1.12)}}
+@media (max-width:640px){.stats{grid-template-columns:1fr 1fr}.stats .num{font-size:1.75rem}}

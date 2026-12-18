@@ -23,7 +23,7 @@
 <meta name="twitter:description" content="On-page, technical and e-commerce SEO projects. Open to roles in Dehradun and remote.">
 <meta name="twitter:image" content="https://seoravichaurasia.github.io/og.png?v=2">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=20261219b">
+<link rel="stylesheet" href="styles.css?v=20261219c">
 <script src="script.js?v=20261031h"></script>
 <script type="application/ld+json">
 {
@@ -73,7 +73,7 @@
 <div class="progress" aria-hidden="true"><span></span></div>
 <header class="topbar">
   <div class="wrap nav">
-    <a class="brand" href="#top">Ravi Chaurasia</a>
+    <div class="brandwrap"><a class="brand" href="#top">Ravi Chaurasia</a><a class="hdr-avail" href="#hire" aria-label="Available for work, see how to hire me"><span class="adot" aria-hidden="true"></span><span class="a-long">Available for work</span><span class="a-short" aria-hidden="true">Available</span></a></div>
     <nav aria-label="Main" id="mainnav">
       <a href="#work">Projects</a>
       <a href="#skills">Skills</a>
@@ -102,6 +102,12 @@
       <a class="btn" href="#contact">Get in touch</a>
         <a class="btn" href="https://www.linkedin.com/in/ravichaurasia9261/" target="_blank" rel="noopener me">LinkedIn</a>
     </div>
+    <ul class="stats" aria-label="Key numbers">
+      <li><span class="num" data-to="16" data-suffix="+">16+</span><span class="lbl">Client websites</span></li>
+      <li><span class="num" data-to="6">6</span><span class="lbl">Countries</span></li>
+      <li><span class="num" data-to="1.5" data-dec="1" data-suffix="+">1.5+</span><span class="lbl">Years in SEO</span></li>
+      <li><span class="num" data-to="5">5</span><span class="lbl">Industries</span></li>
+    </ul>
   </div>
 </section>
 
@@ -458,6 +464,15 @@
 <script>
 (function(){var el=document.querySelector('.site-feature');if(!el||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 el.classList.add('sf-wait');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){el.classList.remove('sf-wait');el.classList.add('slam');var s=document.getElementById('hire');if(s)s.classList.add('shake');io.disconnect();}});},{threshold:.45});io.observe(el);})();
+</script>
+<script>
+(function(){var s=document.querySelector('.stats');if(!s)return;var nums=s.querySelectorAll('.num');
+if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+nums.forEach(function(n){n.textContent='0'+(n.dataset.suffix||'');});
+var io=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;io.disconnect();s.classList.add('go');
+nums.forEach(function(n,i){var to=parseFloat(n.dataset.to),dec=+(n.dataset.dec||0),suf=n.dataset.suffix||'',dur=1400,t0=null;
+function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/dur,1),e=1-Math.pow(1-p,3);n.textContent=(to*e).toFixed(dec)+suf;if(p<1)requestAnimationFrame(step);else n.classList.add('done');}
+setTimeout(function(){requestAnimationFrame(step);},i*120);});},{threshold:.4});io.observe(s);})();
 </script>
 </body>
 </html>
